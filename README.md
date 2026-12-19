@@ -1,27 +1,17 @@
-<div align="center">
-
-# Webmidi
+<h1 align="center">
+  <a href="https://ydah.github.io/webmidi/"><img src="docs/gem.svg" width="80" alt=""></a><br>
+  webmidi
+</h1>
 
 <p align="center">
   <a href="https://rubygems.org/gems/webmidi"><img src="https://img.shields.io/gem/v/webmidi?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
-  <a href="https://rubygems.org/gems/webmidi"><img src="https://img.shields.io/gem/dt/webmidi?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
   <a href="webmidi.gemspec"><img src="https://img.shields.io/badge/Ruby-3.2%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 3.2.0"></a>
   <a href="https://github.com/ydah/webmidi/actions/workflows/main.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/webmidi/main.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
-  <a href="LICENSE.txt"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ydah/webmidi/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/webmidi/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
-  <a href="https://github.com/ydah/webmidi/actions/workflows/zizmor.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/webmidi/zizmor.yml?style=flat-square&amp;branch=main&amp;label=zizmor" alt="zizmor status"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
-  <a href="https://github.com/ydah/webmidi/issues"><img src="https://img.shields.io/github/issues/ydah/webmidi?style=flat-square&amp;label=issues" alt="Open issues"></a>
+  <a href="https://ydah.github.io/webmidi/">Website</a> · <a href="https://ydah.github.io/webmidi/reference/">Reference Guide</a> · <a href="#installation">Installation</a> · <a href="#quick-start">Quick Start</a>
 </p>
-
-<p align="center">
-  <a href="#requirements">Requirements</a> · <a href="#installation">Installation</a> · <a href="#quick-start">Quick Start</a> · <a href="#development">Development</a> · <a href="#license">License</a>
-</p>
-
-</div>
 
 Webmidi is a pure-Ruby MIDI library inspired by the W3C Web MIDI API.
 It provides MIDI messages, ports, Standard MIDI File I/O, middleware,

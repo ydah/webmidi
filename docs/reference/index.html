@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reference Guide | webmidi</title>
+  <meta name="description" content="Pure-Ruby MIDI library for messages, ports, SMF I/O, middleware, network MIDI, and MIDI 2.0 UMP.">
+  <link rel="icon" href="../gem.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <nav aria-label="Project">
+    <a class="brand" href="../"><img src="../gem.svg" width="36" height="36" alt="">webmidi</a>
+    <a href="https://github.com/ydah/webmidi">GitHub <span aria-hidden="true">↗</span></a>
+  </nav>
+</header>
+<main class="manual">
+  <aside><details open><summary>On this page</summary>
+<a href="#requirements">Requirements</a>
+<a href="#quick-start">Quick Start</a>
+<a href="#core-apis">Core APIs</a>
+<a href="#included">Included</a>
+</details></aside>
+  <article>
+    <h1>Reference Guide</h1>
+    <p>Examples and options from the <a href="https://github.com/ydah/webmidi#readme">webmidi README on main</a>. Check the <a href="https://rubygems.org/gems/webmidi">published version</a> for release availability.</p>
+<h2 id="requirements">Requirements</h2>
+<ul>
+<li>Ruby 3.2 or newer</li>
+</ul>
+<h2 id="quick-start">Quick Start</h2>
+<pre><code class="language-ruby">require &quot;webmidi&quot;
+
+loopback = Webmidi::Virtual::Loopback.create(name: &quot;Demo&quot;)
+
+loopback.input.on_message do |message|
+  puts message.to_hex
+end
+
+loopback.output.note_on(60, velocity: 100)
+loopback.output.note_off(60)
+
+loopback.close
+</code></pre>
+<h2 id="core-apis">Core APIs</h2>
+<pre><code class="language-ruby"># MIDI messages
+message = Webmidi::Message.note_on(:C4, velocity: 100, channel: 0)
+message.to_bytes # =&gt; [0x90, 60, 100]
+
+parsed = Webmidi::Message.from_bytes(0x90, 60, 100)
+
+# Standard MIDI Files
+sequence = Webmidi::SMF::Sequence.read(&quot;input.mid&quot;)
+sequence.write(&quot;output.mid&quot;)
+
+# MIDI 2.0 UMP
+ump = Webmidi::Message.upgrade(message)
+midi1 = Webmidi::Message.downgrade(ump)
+</code></pre>
+<h2 id="included">Included</h2>
+<ul>
+<li>MIDI 1.0 channel and system messages</li>
+<li>MIDI byte parsing, stream parsing, and running status support</li>
+<li>Virtual input/output ports and loopback ports</li>
+<li>Standard MIDI File format 0/1 reader and writer</li>
+<li>Middleware for filtering, transposition, velocity changes, logging, recording, and routing</li>
+<li>Music helpers for notes, chords, scales, rhythm, and frequencies</li>
+<li>RTP-MIDI, AppleMIDI negotiation, and OSC bridging</li>
+<li>MIDI 2.0 Universal MIDI Packet parsing and MIDI 1.0 conversion</li>
+</ul>
+  </article>
+</main>
+<footer>
+  <a href="https://rubygems.org/gems/webmidi">RubyGems</a>
+  <a href="https://github.com/ydah/webmidi#readme">README</a>
+  <a href="https://github.com/ydah/webmidi/issues">Issues</a>
+</footer>
+</body>
+</html>
