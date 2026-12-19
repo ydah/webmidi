@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
-  <title>webmidi</title>
-  <path fill="#5821a6" d="M22 4h36l19 23-6 33-31 18L9 60 3 27Z"/>
-  <path fill="#5b3bd8" d="M3 27 22 4h36l19 23-37-12Z"/>
-  <path fill="#54187b" d="M9 60 3 27l15 28 22 23Z"/>
-  <path fill="#5b29d1" d="m71 60 6-33-15 28-22 23Z"/>
-  <path d="M22 26h36v28H22zM31 26v28M40 26v28M49 26v28 M29 28v12h4V28M47 28v12h4V28" fill="none" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" stroke-linecap="round" stroke-linejoin="round">
+  <title>webmidi — A MIDI keyboard circling the globe</title>
+  <ellipse fill="#377AC6" cx="50" cy="49" rx="42" ry="42"/>
+  <path stroke="#A6DEF8" stroke-width="3" fill="none" d="M9 49H91M50 7C19 18 19 80 50 91 81 80 81 18 50 7M50 7V91M17 24Q50 40 83 24M17 74Q50 58 83 74"/>
+  <g transform="rotate(-15 50 50)"><rect fill="#2B425F" x="6" y="32" width="88" height="35" rx="5"/><rect fill="#FFFFFF" x="11" y="36" width="11" height="26" rx="1"/><rect fill="#FFFFFF" x="24" y="36" width="11" height="26" rx="1"/><rect fill="#FFFFFF" x="37" y="36" width="11" height="26" rx="1"/><rect fill="#FFFFFF" x="50" y="36" width="11" height="26" rx="1"/><rect fill="#FFFFFF" x="63" y="36" width="11" height="26" rx="1"/><rect fill="#FFFFFF" x="76" y="36" width="11" height="26" rx="1"/><rect fill="#2E456A" x="19" y="35" width="6" height="16" rx="1"/><rect fill="#2E456A" x="32" y="35" width="6" height="16" rx="1"/><rect fill="#2E456A" x="58" y="35" width="6" height="16" rx="1"/><rect fill="#2E456A" x="71" y="35" width="6" height="16" rx="1"/></g>
 </svg>
