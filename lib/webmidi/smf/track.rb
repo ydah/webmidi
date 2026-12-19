@@ -5,7 +5,7 @@ module Webmidi
     class Track
       include Enumerable
 
-      NoteSpan = Struct.new(:note, :channel, :start_time, :end_time, :duration, :note_on, :note_off, keyword_init: true)
+      NoteSpan = Struct.new(:note, :channel, :start_time, :end_time, :duration, :note_on, :note_off)
 
       attr_accessor :name, :channel
 
